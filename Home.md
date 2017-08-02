@@ -1,2 +1,3 @@
-Welcome to the github Israel stem Projest!!
+Welcome to the github Israel stem Project.
+
 
